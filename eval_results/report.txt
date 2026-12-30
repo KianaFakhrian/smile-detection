@@ -1,0 +1,10 @@
+Smile Detection — Test Set Evaluation
+========================================
+checkpoint : smile_mobilenetv2_best.pth
+test size  : 389
+accuracy   : 0.8946
+macro F1   : 0.8932
+AUC        : 0.9453
+smile  : P=0.8869 R=0.9245 F1=0.9053
+non-sm : P=0.9048 R=0.8588 F1=0.8812
+confusion (tn,fp,fn,tp) = (152,25,16,196)
